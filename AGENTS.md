@@ -75,3 +75,13 @@ changing anything under `Sources/`.
   argue with disasters, crime, or harm to people, and never use the user's home, family, or safety
   as an example.
 - Run the checks you can run yourself instead of asking the user to run them.
+
+## Code comments
+
+Write code without comments. A comment that repeats the code adds noise, a stale comment misleads, and a comment that excuses a hack tells the next agent the hack is acceptable.
+
+- Let names, small functions, types and tests carry the meaning.
+- Record a non-obvious decision in an ADR under `docs/adr/` (create the folder if it is missing), not in the code.
+- If an implementation needs a comment to excuse it, fix the implementation, or file an issue for it and leave the comment out.
+- In lines you change, delete tautological and stale comments, move decision records into an ADR, and file an issue for each excuse.
+- Allowed: comments that a tool reads, such as shebangs, license headers, build tags, and lint or type-checker directives.
